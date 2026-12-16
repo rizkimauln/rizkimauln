@@ -17,26 +17,26 @@
 ---
 
 <!-- ============ ABOUT ME ============ -->
-## 🧑‍💻 About Me
+## About Me
 
 Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Djati Bandung**. Saya adalah seorang **AI Engineer**, **Web & Android Developer**, sekaligus pegiat **Multimedia Production**. Saya senang membangun aplikasi yang cerdas dan fungsional, lalu mengemasnya dengan desain dan visual yang menarik. 🚀
 
 ---
 
 <!-- ============ TECH STACK ============ -->
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
-<p align="center"><b>💻 Languages & Web</b></p>
+<p align="center"><b>Languages & Web</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,php,java,kotlin,js,html,css,react&theme=dark" alt="languages and web" />
 </p>
 
-<p align="center"><b>⚙️ Framework & Database</b></p>
+<p align="center"><b>Framework & Database</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=laravel,mysql,postgres&theme=dark" alt="framework and database" />
 </p>
 
-<p align="center"><b>🎨 Design & Tools</b></p>
+<p align="center"><b>Design & Tools</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=androidstudio,vscode,git,ps,ai&theme=dark" alt="design and tools" />
 </p>
@@ -52,7 +52,7 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
 ---
 
 <!-- ============ GITHUB STATS ============ -->
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=rizkimauln&show_icons=true&theme=github_dark&border_radius=12&hide_rank=false" height="165" alt="GitHub stats" />
@@ -63,14 +63,10 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
   <img src="https://streak-stats.demolab.com?user=rizkimauln&theme=github-dark-blue&border_radius=12" height="165" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Activity graph" />
-</p>
-
 ---
 
 <!-- ============ SNAKE ============ -->
-## 🐍 Contribution Snake
+## Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/rizkimauln/rizkimauln/output/snake-dark.svg" alt="Snake animation" />
