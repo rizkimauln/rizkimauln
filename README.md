@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rizki%20Maulana&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20•%20Web%20%26%20Android%20Developer%20•%20Multimedia&descAlignY=58&descSize=16&animation=fadeIn" alt="header" />
+  <img src="./assets/header.svg" width="100%" alt="header" />
 </p>
 
 <p align="center">
@@ -55,7 +55,7 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rizkimauln&show_icons=true&theme=github_dark&border_radius=12&include_all_commits=true&count_private=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rizkimauln&show_icons=true&theme=github_dark&border_radius=12&hide_rank=false" height="165" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizkimauln&layout=compact&theme=github_dark&border_radius=12&langs_count=6" height="165" alt="Top languages" />
 </p>
 
@@ -64,7 +64,7 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rizkimauln&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=false&radius=12" alt="Activity graph" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Activity graph" />
 </p>
 
 ---
@@ -84,5 +84,5 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
+  <img src="./assets/footer.svg" width="100%" alt="footer" />
 </p>
