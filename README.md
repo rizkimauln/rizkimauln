@@ -23,7 +23,7 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
 
 ---
 
-<!-- ============ TECH STACK ============ -->
+<!-- ============ TECH STACK =========== -->
 ## Tech Stack & Tools
 
 <p align="center"><b>Languages & Web</b></p>
@@ -55,11 +55,7 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rizkimauln&show_icons=true&theme=github_dark&border_radius=12&hide_rank=false" height="165" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizkimauln&layout=compact&theme=github_dark&border_radius=12&langs_count=6" height="165" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=rizkimauln&theme=github-dark-blue&border_radius=12" height="165" alt="GitHub streak" />
 </p>
 
