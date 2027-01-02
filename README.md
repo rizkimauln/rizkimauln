@@ -65,7 +65,11 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
 ## Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rizkimauln/rizkimauln/output/snake-dark.svg" alt="Snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rizkimauln/rizkimauln/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rizkimauln/rizkimauln/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/rizkimauln/rizkimauln/output/snake-dark.svg" alt="Snake animation" />
+  </picture>
 </p>
 
 ---
