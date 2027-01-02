@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="header" />
+  <img src="./assets/header.svg" width="100%" alt="Rizki Maulana Header Banner" />
 </p>
 
 <p align="center">
@@ -80,5 +80,5 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="footer" />
+  <img src="./assets/footer.svg" width="100%" alt="Rizki Maulana Footer Banner" />
 </p>
