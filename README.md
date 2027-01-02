@@ -17,14 +17,21 @@
 ---
 
 <!-- ============ ABOUT ME ============ -->
-## About Me
+## Tentang saya
 
-Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Djati Bandung**. Saya adalah seorang **AI Engineer**, **Web & Android Developer**, sekaligus pegiat **Multimedia Production**. Saya senang membangun aplikasi yang cerdas dan fungsional, lalu mengemasnya dengan desain dan visual yang menarik. 🚀
+Saya **Rizki Maulana**, mahasiswa Teknik Informatika di UIN Sunan Gunung Djati Bandung. Saya mengembangkan aplikasi web dan Android, bereksperimen dengan machine learning, dan membuat alat untuk produksi multimedia.
 
----
+## Proyek pilihan
 
-<!-- ============ TECH STACK =========== -->
-## Tech Stack & Tools
+| Proyek | Yang bisa dicoba |
+| --- | --- |
+| [Pilah Audio](https://github.com/rizkimauln/PilahAudio) | [Coba langsung](https://rizkimauln.github.io/PilahAudio/#contoh) untuk meninjau rekaman per kelas di browser. |
+| [CareerPath AI](https://github.com/rizkimauln/CareerPath-AI) | Bandingkan keterampilan dengan kebutuhan karier TI melalui FastAPI, Laravel, dan React. |
+| [Aksara Nusantara](https://github.com/rizkimauln/Klasifikasi-Aksara-Nusantara) | Kenali citra aksara Bali, Jawa, dan Sunda dengan EfficientNet. |
+| [Hipud](https://github.com/rizkimauln/HipudApp) | Jelajahi alur pemesanan makanan di Android dengan Kotlin. |
+| [Presenter Dock OBS](https://github.com/rizkimauln/PresenterDockOBS) | Kendalikan presentasi PDF dan gambar dari panel OBS Studio. |
+
+## Teknologi dan alat
 
 <p align="center"><b>Languages & Web</b></p>
 <p align="center">
@@ -52,7 +59,7 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
 ---
 
 <!-- ============ GITHUB STATS ============ -->
-## GitHub Stats
+## Statistik GitHub
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizkimauln&layout=compact&theme=github_dark&border_radius=12&langs_count=6" height="165" alt="Top languages" />
@@ -62,7 +69,7 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
 ---
 
 <!-- ============ SNAKE ============ -->
-## Contribution Snake
+## Aktivitas kontribusi
 
 <p align="center">
   <picture>
