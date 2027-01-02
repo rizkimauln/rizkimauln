@@ -80,5 +80,5 @@ Halo! Saya **Rizki Maulana**, mahasiswa **Teknik Informatika UIN Sunan Gunung Dj
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Rizki Maulana Footer Banner" />
+  <img src="./assets/footer.svg" width="100%" loading="lazy" alt="Rizki Maulana Footer Banner" />
 </p>
